@@ -8,7 +8,7 @@ One line, 139 characters, pitching an original game to a publisher — built for
 
 ## Why it works
 
-The judge picks the pitch it most wants to play, so the line sells a playable fantasy, not a joke about games. It names a concrete game (SEVERANCE PAY), hands the player a job nobody has played before — HR for the villain's workforce — and lands a twist in the tail: the hero you've been quietly resenting is your next performance review. One surprising role, one clear conflict, one reason to keep playing: 139 characters, no filler.
+The judge picks the pitch it most wants to play, so the line sells a playable fantasy, not a joke about games. It names a concrete game (SEVERANCE PAY), hands the player a job nobody has ever played before — HR for the villain's workforce — and lands a twist in the tail: the hero you've been quietly resenting is your next performance review. One surprising role, one clear conflict, one reason to keep playing: 139 characters, no filler.
 
 ## Run it
 
